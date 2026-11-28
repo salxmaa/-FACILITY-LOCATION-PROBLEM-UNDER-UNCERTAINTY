@@ -1,0 +1,15 @@
+metric,value,unit
+Total_expected_cost,63001568.91480033,USD
+Stage1_fixed_cost,46838.0,USD
+Expected_transport_cost,62954730.91480032,USD
+Value_of_Stochastic_Solution,3349769.350863613,USD
+Open_facilities,"[0, 1, 2]",
+Transport_cost_S1_Low,54200035.33296,USD
+Transport_cost_S2_Medium,62781290.73527999,USD
+Transport_cost_S3_High,71607387.905975,USD
+Probability_S1_Low,0.32983298329832983,
+Probability_S2_Medium,0.32983298329832983,
+Probability_S3_High,0.34033403340334034,
+Demand_S1_Low,125626.9676,units
+Demand_S2_Medium,144468.1079,units
+Demand_S3_High,162601.1933,units
